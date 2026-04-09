@@ -1,8 +1,12 @@
+import PropsManager from "@/components/Javascript/PropsManager";
 
-
-export default function Home() {
+const page = () => {
   return (
-    <h1>Home Page</h1>
-    
+    <div>
+      <h1 className="text-2xl text-center">Calendar App</h1>
+      <PropsManager />
+    </div>
   );
-}
+};
+
+export default page;

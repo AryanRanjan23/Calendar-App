@@ -1,0 +1,103 @@
+// hooks/useMonthTheme.js
+"use client";
+
+export const MONTH_THEMES = {
+  1: {
+    accent: "#38bdf8",
+    accentDark: "#0284c7",
+    bg: "#f0f9ff",
+    label: "Winter Blue",
+    chevron1: "#38bdf8",
+    chevron2: "#0284c7",
+  },
+  2: {
+    accent: "#f472b6",
+    accentDark: "#be185d",
+    bg: "#fdf2f8",
+    label: "Valentine Rose",
+    chevron1: "#f472b6",
+    chevron2: "#be185d",
+  },
+  3: {
+    accent: "#4ade80",
+    accentDark: "#15803d",
+    bg: "#f0fdf4",
+    label: "Spring Green",
+    chevron1: "#4ade80",
+    chevron2: "#15803d",
+  },
+  4: {
+    accent: "#a78bfa",
+    accentDark: "#6d28d9",
+    bg: "#f5f3ff",
+    label: "Lavender Bloom",
+    chevron1: "#a78bfa",
+    chevron2: "#6d28d9",
+  },
+  5: {
+    accent: "#fb923c",
+    accentDark: "#c2410c",
+    bg: "#fff7ed",
+    label: "Blossom Orange",
+    chevron1: "#fb923c",
+    chevron2: "#c2410c",
+  },
+  6: {
+    accent: "#facc15",
+    accentDark: "#a16207",
+    bg: "#fefce8",
+    label: "Summer Gold",
+    chevron1: "#facc15",
+    chevron2: "#ca8a04",
+  },
+  7: {
+    accent: "#f87171",
+    accentDark: "#b91c1c",
+    bg: "#fef2f2",
+    label: "Heatwave Red",
+    chevron1: "#f87171",
+    chevron2: "#b91c1c",
+  },
+  8: {
+    accent: "#34d399",
+    accentDark: "#065f46",
+    bg: "#ecfdf5",
+    label: "Coastal Teal",
+    chevron1: "#34d399",
+    chevron2: "#059669",
+  },
+  9: {
+    accent: "#fb923c",
+    accentDark: "#9a3412",
+    bg: "#fff7ed",
+    label: "Harvest Amber",
+    chevron1: "#fb923c",
+    chevron2: "#9a3412",
+  },
+  10: {
+    accent: "#f97316",
+    accentDark: "#7c2d12",
+    bg: "#fff7ed",
+    label: "Autumn Ember",
+    chevron1: "#f97316",
+    chevron2: "#7c2d12",
+  },
+  11: {
+    accent: "#94a3b8",
+    accentDark: "#334155",
+    bg: "#f8fafc",
+    label: "Misty Slate",
+    chevron1: "#94a3b8",
+    chevron2: "#475569",
+  },
+  12: {
+    accent: "#60a5fa",
+    accentDark: "#1e3a8a",
+    bg: "#eff6ff",
+    label: "Frost & Snow",
+    chevron1: "#60a5fa",
+    chevron2: "#1e3a8a",
+  },
+};
+
+export const useMonthTheme = (month) => MONTH_THEMES[month] ?? MONTH_THEMES[1];
